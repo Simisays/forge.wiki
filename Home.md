@@ -20,6 +20,10 @@ Forge is missing the cards with the "Assist" mechanic where other players may pa
 1. [The Crowd Goes Wild](https://scryfall.com/card/bbd/68/the-crowd-goes-wild)
 1. [Vampire Charmseeker](https://scryfall.com/card/bbd/78/vampire-charmseeker)
 
-Conspiracy Take The Crown (August 2018) (20
+## Conspiracy: Take The Crown (August 2016) (20 Cards)
 
-[Animus of Predation](https://scryfall.com/card/cn2/60/animus-of-predation)
+1. [Animus of Predation](https://scryfall.com/card/cn2/60/animus-of-predation)
+1. [Archdemon of Paliano](https://scryfall.com/card/cn2/39/archdemon-of-paliano)
+1. [Custodi Peacekeeper](https://scryfall.com/card/cn2/14/custodi-peacekeeper)
+1. [Garbage Fire](https://scryfall.com/card/cn2/52/garbage-fire)
+
