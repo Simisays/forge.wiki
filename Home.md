@@ -6,6 +6,22 @@
 
 1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh)
 
+## Dominaria United (DMU) September 2022 & Alchemy Dominaria United (YDMU)
+
+1. [Argivian Cavalier](https://scryfall.com/card/dmu/4/argivian-cavalier)
+1. [Balduvian Berserker](https://scryfall.com/card/dmu/116/balduvian-berserker)
+1. [Barkweave Crusher](https://scryfall.com/card/dmu/154/barkweave-crusher)
+1. [Benalish Faithbonder](https://scryfall.com/card/dmu/7/benalish-faithbonder)
+1. [Benalish Knight-Counselor](https://scryfall.com/card/ydmu/1/benalish-knight-counselor)
+1. [Coalition Skyknight](https://scryfall.com/card/dmu/14/coalition-skyknight)
+1. [Coalition Warbrute](https://scryfall.com/card/dmu/118/coalition-warbrute)
+1. [Goblin Morale Sergeant](https://scryfall.com/card/ydmu/14/goblin-morale-sergeant)
+1. [Guardian of New Benalia](https://scryfall.com/card/dmu/19/guardian-of-new-benalia)
+1. [Hexbane Tortoise](https://scryfall.com/card/dmu/166/hexbane-tortoise)
+1. [Keldon Flamesage](https://scryfall.com/card/dmu/135/keldon-flamesage)
+1. [Linebreaker Baloth](https://scryfall.com/card/dmu/168/linebreaker-baloth)
+1. [Yavimaya Steelcrusher](https://scryfall.com/card/dmu/152/yavimaya-steelcrusher)
+
 ## Battlebond (BBD) (May 2018) (16 cards)
 
 Forge is missing the cards with the "Assist" mechanic where other players may pay mana to help cast the spell. The main problem engine wise is that currently this isn't possible with restricted mana (like mana that you can only use to cast creature spells) 
