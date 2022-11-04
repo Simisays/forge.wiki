@@ -1,12 +1,12 @@
-## Transformers (BOT) (1 Card)
+## Transformers (BOT) [1 Card]
 
 1. [Prowl, Stoic Strategist](https://scryfall.com/card/bot/1/prowl-stoic-strategist-prowl-pursuit-vehicle)
 
-## Warhammer 40,000 Commander Deck Set (40K) (1 Card)
+## Warhammer 40,000 Commander Deck Set (40K) [1 Card]
 
 1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh)
 
-## Dominaria United (DMU) & Alchemy Dominaria United (YDMU)
+## Dominaria United (DMU) & Alchemy Dominaria United (YDMU) [13 Cards]
 
 1. [Argivian Cavalier](https://scryfall.com/card/dmu/4/argivian-cavalier)
 1. [Balduvian Berserker](https://scryfall.com/card/dmu/116/balduvian-berserker)
