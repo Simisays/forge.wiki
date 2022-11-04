@@ -22,7 +22,7 @@
 1. [Linebreaker Baloth](https://scryfall.com/card/dmu/168/linebreaker-baloth)
 1. [Yavimaya Steelcrusher](https://scryfall.com/card/dmu/152/yavimaya-steelcrusher)
 
-## Battlebond (BBD) (May 2018) (16 cards)
+## Battlebond (BBD) (May 2018) [16 cards]
 
 Forge is missing the cards with the "Assist" mechanic where other players may pay mana to help cast the spell. The main problem engine wise is that currently this isn't possible with restricted mana (like mana that you can only use to cast creature spells) 
 
@@ -43,7 +43,7 @@ Forge is missing the cards with the "Assist" mechanic where other players may pa
 1. [The Crowd Goes Wild](https://scryfall.com/card/bbd/68/the-crowd-goes-wild)
 1. [Vampire Charmseeker](https://scryfall.com/card/bbd/78/vampire-charmseeker)
 
-## Conspiracy: Take The Crown (CN2) (August 2016) (12 Cards)
+## Conspiracy: Take The Crown (CN2) (August 2016) [12 Cards]
 
 1. [Animus of Predation](https://scryfall.com/card/cn2/60/animus-of-predation)
 1. [Archdemon of Paliano](https://scryfall.com/card/cn2/39/archdemon-of-paliano)
@@ -58,7 +58,7 @@ Forge is missing the cards with the "Assist" mechanic where other players may pa
 1. [Volatile Chimera](https://scryfall.com/card/cn2/59/volatile-chimera)
 1. [Regicide](https://scryfall.com/card/cn2/45/regicide)
 
-## Conspiracy (CNS) (June 2014) (13 cards)
+## Conspiracy (CNS) (June 2014) [13 cards]
 
 1. [Aether Searcher](https://scryfall.com/card/cns/53/aether-searcher)
 1. [Agent of Acquisitions](https://scryfall.com/card/cns/54/agent-of-acquisitions)
