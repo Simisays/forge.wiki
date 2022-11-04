@@ -8,14 +8,14 @@
 
 ## Unfinity (UNF) [1 Card]
 
-1. [Aerialephant](https://scryfall.com/card/unf/2/aerialephant)Aerialephant (UNF)
-1. [_____ Bird Gets the Worm](https://scryfall.com/card/unf/5/_____-bird-gets-the-worm)_____ Bird Gets the Worm (UNF)
-1. [Clowning Around](https://scryfall.com/card/unf/6/clowning-around)Clowning Around (UNF)
-1. [Complaints Clerk](https://scryfall.com/card/unf/7/complaints-clerk)Complaints Clerk (UNF)
-1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie)A Good Day to Pie (UNF)
-1. [Park Bleater](https://scryfall.com/card/unf/21/park-bleater)Park Bleater (UNF)
-1. [Pin Collection](https://scryfall.com/card/unf/23/pin-collection)Pin Collection (UNF)
-1. [Ride Guide](https://scryfall.com/card/unf/24/ride-guide)Ride Guide (UNF)
+1. [Aerialephant](https://scryfall.com/card/unf/2/aerialephant)
+1. [_____ Bird Gets the Worm](https://scryfall.com/card/unf/5/_____-bird-gets-the-worm)
+1. [Clowning Around](https://scryfall.com/card/unf/6/clowning-around)
+1. [Complaints Clerk](https://scryfall.com/card/unf/7/complaints-clerk)
+1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie)
+1. [Park Bleater](https://scryfall.com/card/unf/21/park-bleater)
+1. [Pin Collection](https://scryfall.com/card/unf/23/pin-collection)
+1. [Ride Guide](https://scryfall.com/card/unf/24/ride-guide)
 1. [Robo-Piñata](https://scryfall.com/card/unf/25/robo-pi%C3%B1ata)Robo-Piñata (UNF)
 1. [Sanguine Sipper](https://scryfall.com/card/unf/26/sanguine-sipper)Sanguine Sipper (UNF)
 1. [Starlight Spectacular](https://scryfall.com/card/unf/28/starlight-spectacular)Starlight Spectacular (UNF)
