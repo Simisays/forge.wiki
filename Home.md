@@ -27,3 +27,19 @@ Forge is missing the cards with the "Assist" mechanic where other players may pa
 1. [Custodi Peacekeeper](https://scryfall.com/card/cn2/14/custodi-peacekeeper)
 1. [Garbage Fire](https://scryfall.com/card/cn2/52/garbage-fire)
 
+## Conspiracy (CNS) (June 2014) (12 cards)
+
+1. [Aether Searcher](https://scryfall.com/card/cns/53/aether-searcher)
+1. [Agent of Acquisitions](https://scryfall.com/card/cns/54/agent-of-acquisitions)
+1. [Backup Plan](https://scryfall.com/card/cns/2/backup-plan)
+1. [Canal Dredger](https://scryfall.com/card/cns/55/canal-dredger)
+1. [Cogwork Grinder](https://scryfall.com/card/cns/57/cogwork-grinder)
+1. [Cogwork Librarian](https://scryfall.com/card/cns/58/cogwork-librarian)
+1. [Cogwork Spy](https://scryfall.com/card/cns/59/cogwork-spy)
+1. [Cogwork Tracker](https://scryfall.com/card/cns/60/cogwork-tracker)
+1. [Deal Broker](https://scryfall.com/card/cns/61/deal-broker)
+1. [Lore Seeker](https://scryfall.com/card/cns/62/lore-seeker)
+1. [Lurking Automaton](https://scryfall.com/card/cns/63/lurking-automaton)
+1. [Paliano, the High City](https://scryfall.com/card/cns/65/paliano-the-high-city)
+1. [Whispergear Sneak](https://scryfall.com/card/cns/64/whispergear-sneak)
+
