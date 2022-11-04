@@ -1,5 +1,12 @@
-## Warhammer 40,000 Commander Deck Set 
-## Battlebond (May 2018) (16 cards)
+## Transformers (BOT) (November 2022) (1 Card)
+
+1. [Prowl, Stoic Strategist](https://scryfall.com/card/bot/1/prowl-stoic-strategist-prowl-pursuit-vehicle)
+
+## Warhammer 40,000 Commander Deck Set  (40K) (October 2022) (1 Card)
+
+1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh)
+
+## Battlebond (BBD) (May 2018) (16 cards)
 
 Forge is missing the cards with the "Assist" mechanic where other players may pay mana to help cast the spell. The main problem engine wise is that currently this isn't possible with restricted mana (like mana that you can only use to cast creature spells) 
 
