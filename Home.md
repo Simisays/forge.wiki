@@ -20,14 +20,22 @@ Forge is missing the cards with the "Assist" mechanic where other players may pa
 1. [The Crowd Goes Wild](https://scryfall.com/card/bbd/68/the-crowd-goes-wild)
 1. [Vampire Charmseeker](https://scryfall.com/card/bbd/78/vampire-charmseeker)
 
-## Conspiracy: Take The Crown (August 2016) (20 Cards)
+## Conspiracy: Take The Crown (CN2) (August 2016) (12 Cards)
 
 1. [Animus of Predation](https://scryfall.com/card/cn2/60/animus-of-predation)
 1. [Archdemon of Paliano](https://scryfall.com/card/cn2/39/archdemon-of-paliano)
 1. [Custodi Peacekeeper](https://scryfall.com/card/cn2/14/custodi-peacekeeper)
 1. [Garbage Fire](https://scryfall.com/card/cn2/52/garbage-fire)
+1. [Illusionary Informant](https://scryfall.com/card/cn2/32/illusionary-informant)
+1. [Paliano Vanguard](https://scryfall.com/card/cn2/20/paliano-vanguard)
+1. [Spire Phantasm](https://scryfall.com/card/cn2/37/spire-phantasm)
+1. [Pyretic Hunter](https://scryfall.com/card/cn2/56/pyretic-hunter)
+1. [Leovold's Operative](https://scryfall.com/card/cn2/66/leovolds-operative)
+1. [Noble Banneret](https://scryfall.com/card/cn2/17/noble-banneret)
+1. [Volatile Chimera](https://scryfall.com/card/cn2/59/volatile-chimera)
+1. [Regicide](https://scryfall.com/card/cn2/45/regicide)
 
-## Conspiracy (CNS) (June 2014) (12 cards)
+## Conspiracy (CNS) (June 2014) (13 cards)
 
 1. [Aether Searcher](https://scryfall.com/card/cns/53/aether-searcher)
 1. [Agent of Acquisitions](https://scryfall.com/card/cns/54/agent-of-acquisitions)
@@ -42,4 +50,3 @@ Forge is missing the cards with the "Assist" mechanic where other players may pa
 1. [Lurking Automaton](https://scryfall.com/card/cns/63/lurking-automaton)
 1. [Paliano, the High City](https://scryfall.com/card/cns/65/paliano-the-high-city)
 1. [Whispergear Sneak](https://scryfall.com/card/cns/64/whispergear-sneak)
-
