@@ -4,7 +4,7 @@
 ### Warhammer 40,000 Commander Deck Set (40K) [1 Card]
 1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh) - This card has a unique effect where each opponent must attack with at least one creature each turn, creating problems with how valid attack declarations are handled in Forge
 
-### Unfinity (UNF) [1 Card]
+### Unfinity (UNF) [110 Card]
 
 1. [Aerialephant](https://scryfall.com/card/unf/2/aerialephant)
 1. [_____ Bird Gets the Worm](https://scryfall.com/card/unf/5/_____-bird-gets-the-worm)
@@ -57,7 +57,6 @@
 1. [_____ Goblin](https://scryfall.com/card/unf/107/_____-goblin)
 1. [Goblin Airbrusher](https://scryfall.com/card/unf/108/goblin-airbrusher)
 1. [Minotaur de Force](https://scryfall.com/card/unf/114/minotaur-de-force)
-1. [Non-Human Cannonball](https://scryfall.com/card/unf/115/non-human-cannonball)
 1. [Proficient Pyrodancer](https://scryfall.com/card/unf/120/proficient-pyrodancer)
 1. [Rad Rascal](https://scryfall.com/card/unf/121/rad-rascal)
 1. [Wee Champion](https://scryfall.com/card/unf/127/wee-champion)
