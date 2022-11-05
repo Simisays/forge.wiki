@@ -1,16 +1,13 @@
-## Transformers (BOT) [1 Card]
+### Transformers (BOT) [1 Card]
+1. [Prowl, Stoic Strategist](https://scryfall.com/card/bot/1/prowl-stoic-strategist-prowl-pursuit-vehicle) - Prowl currently can't be added due to how exile effects are handled in Forge.
 
-1. [Prowl, Stoic Strategist](https://scryfall.com/card/bot/1/prowl-stoic-strategist-prowl-pursuit-vehicle)
+### Warhammer 40,000 Commander Deck Set (40K) [1 Card]
+1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh) - This card has a unique effect where each opponent must attack with at least one creature each turn, creating problems with how valid attack declarations are handled in Forge
 
-## Warhammer 40,000 Commander Deck Set (40K) [1 Card]
-
-1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh)
-
-## Unfinity (UNF) [1 Card]
+### Unfinity (UNF) [1 Card]
 
 1. [Aerialephant](https://scryfall.com/card/unf/2/aerialephant)
 1. [_____ Bird Gets the Worm](https://scryfall.com/card/unf/5/_____-bird-gets-the-worm)
-1. [Clowning Around](https://scryfall.com/card/unf/6/clowning-around)
 1. [Complaints Clerk](https://scryfall.com/card/unf/7/complaints-clerk)
 1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie)
 1. [Park Bleater](https://scryfall.com/card/unf/21/park-bleater)
@@ -41,17 +38,14 @@
 1. [Carnival Carnivore](https://scryfall.com/card/unf/68/carnival-carnivore)
 1. [Deadbeat Attendant](https://scryfall.com/card/unf/69/deadbeat-attendant)
 1. [Discourtesy Clerk](https://scryfall.com/card/unf/70/discourtesy-clerk)
-1. [Dissatisfied Customer](https://scryfall.com/card/unf/72/dissatisfied-customer)
 1. [Down for Repairs](https://scryfall.com/card/unf/73/down-for-repairs)
 1. [Last Voyage of the _____](https://scryfall.com/card/unf/78/last-voyage-of-the-_____)
 1. ["Lifetime" Pass Holder](https://scryfall.com/card/unf/79/lifetime-pass-holder)
 1. [Line Cutter](https://scryfall.com/card/unf/80/line-cutter)
 1. [Night Shift of the Living Dead](https://scryfall.com/card/unf/81/night-shift-of-the-living-dead)
 1. [Quick Fixer](https://scryfall.com/card/unf/85/quick-fixer)
-1. [Saw in Half](https://scryfall.com/card/unf/88/saw-in-half)
 1. [Scampire](https://scryfall.com/card/unf/89/scampire)
 1. [Scared Stiff](https://scryfall.com/card/unf/90/scared-stiff)
-1. [Six-Sided Die](https://scryfall.com/card/unf/92/six-sided-die)
 1. [Soul Swindler](https://scryfall.com/card/unf/93/soul-swindler)
 1. [Step Right Up](https://scryfall.com/card/unf/94/step-right-up)
 1. [Wolf in _____ Clothing](https://scryfall.com/card/unf/95/wolf-in-_____-clothing)
@@ -64,11 +58,8 @@
 1. [Goblin Airbrusher](https://scryfall.com/card/unf/108/goblin-airbrusher)
 1. [Minotaur de Force](https://scryfall.com/card/unf/114/minotaur-de-force)
 1. [Non-Human Cannonball](https://scryfall.com/card/unf/115/non-human-cannonball)
-1. [One-Clown Band](https://scryfall.com/card/unf/117/one-clown-band)
-1. [Priority Boarding](https://scryfall.com/card/unf/119/priority-boarding)
 1. [Proficient Pyrodancer](https://scryfall.com/card/unf/120/proficient-pyrodancer)
 1. [Rad Rascal](https://scryfall.com/card/unf/121/rad-rascal)
-1. [Slight Malfunction](https://scryfall.com/card/unf/123/slight-malfunction)
 1. [Wee Champion](https://scryfall.com/card/unf/127/wee-champion)
 1. [Atomwheel Acrobats](https://scryfall.com/card/unf/130/atomwheel-acrobats)
 1. [Blorbian Buddy](https://scryfall.com/card/unf/131/blorbian-buddy)
@@ -83,12 +74,9 @@
 1. [Grabby Tabby](https://scryfall.com/card/unf/140/grabby-tabby)
 1. [Lineprancers](https://scryfall.com/card/unf/146/lineprancers)
 1. [_____-o-saurus](https://scryfall.com/card/unf/148/_____-o-saurus)
-1. [Pair o' Dice Lost](https://scryfall.com/card/unf/149/pair-o-dice-lost)
 1. [Petting Zookeeper](https://scryfall.com/card/unf/150/petting-zookeeper)
-1. [Resolute Veggiesaur](https://scryfall.com/card/unf/153/resolute-veggiesaur)
 1. [Squirrel Squatters](https://scryfall.com/card/unf/156/squirrel-squatters)
 1. [Stiltstrider](https://scryfall.com/card/unf/157/stiltstrider)
-1. [Vegetation Abomination](https://scryfall.com/card/unf/160/vegetation-abomination)
 1. [Ambassador Blorpityblorpboop](https://scryfall.com/card/unf/161/ambassador-blorpityblorpboop)
 1. [Captain Rex Nebula](https://scryfall.com/card/unf/164/captain-rex-nebula)
 1. [Comet, Stellar Pup](https://scryfall.com/card/unf/166/comet-stellar-pup)
@@ -99,14 +87,12 @@
 1. [Myra the Magnificent](https://scryfall.com/card/unf/175/myra-the-magnificent)
 1. [Roxi, Publicist to the Stars](https://scryfall.com/card/unf/177/roxi-publicist-to-the-stars)
 1. [Space Beleren](https://scryfall.com/card/unf/178/space-beleren)
-1. [The Space Family Goblinson](https://scryfall.com/card/unf/179/the-space-family-goblinson)
 1. [Spinnerette, Arachnobat](https://scryfall.com/card/unf/180/spinnerette-arachnobat)
 1. [Tusk and Whiskers](https://scryfall.com/card/unf/182/tusk-and-whiskers)
 1. [Celebr-8000](https://scryfall.com/card/unf/185/celebr-8000)
 1. [Clown Car](https://scryfall.com/card/unf/186/clown-car)
 1. [Draconian Gate-Bot](https://scryfall.com/card/unf/188/draconian-gate-bot)
 1. [_____ _____ Rocketship](https://scryfall.com/card/unf/191/_____-_____-rocketship)
-1. [Strength-Testing Hammer](https://scryfall.com/card/unf/193/strength-testing-hammer)
 1. [Ticket Turbotubes](https://scryfall.com/card/unf/194/ticket-turbotubes)
 1. [Ticketomaton](https://scryfall.com/card/unf/195/ticketomaton)
 1. [Wicker Picker](https://scryfall.com/card/unf/196/wicker-picker)
@@ -172,6 +158,8 @@ Forge is missing the cards with the "Assist" mechanic where other players may pa
 
 ## Conspiracy: Take The Crown (CN2) (August 2016) [12 Cards]
 
+Forge is missing a lot of the "Draft matters" or "Meta-Draft" cards. These cards allow you to do game actions during draft. Currently this would require a lot of work before this could be implemented. 
+
 1. [Animus of Predation](https://scryfall.com/card/cn2/60/animus-of-predation)
 1. [Archdemon of Paliano](https://scryfall.com/card/cn2/39/archdemon-of-paliano)
 1. [Custodi Peacekeeper](https://scryfall.com/card/cn2/14/custodi-peacekeeper)
@@ -186,6 +174,8 @@ Forge is missing the cards with the "Assist" mechanic where other players may pa
 1. [Regicide](https://scryfall.com/card/cn2/45/regicide)
 
 ## Conspiracy (CNS) (June 2014) [13 cards]
+
+Same as above, implementing these "draft matters" cards would require a complete rework of how drafts work. Thankfully none of these cards are playable outside their limited environnement. 
 
 1. [Aether Searcher](https://scryfall.com/card/cns/53/aether-searcher)
 1. [Agent of Acquisitions](https://scryfall.com/card/cns/54/agent-of-acquisitions)
