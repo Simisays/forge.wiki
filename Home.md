@@ -134,26 +134,26 @@
 1. [Linebreaker Baloth](https://scryfall.com/card/dmu/168/linebreaker-baloth)
 1. [Yavimaya Steelcrusher](https://scryfall.com/card/dmu/152/yavimaya-steelcrusher)
 
-## Battlebond (BBD) (May 2018) [16 cards]
+### Battlebond (BBD) (May 2018) [16 cards]
 
 Forge is missing the cards with the "Assist" mechanic where other players may pay mana to help cast the spell. The main problem engine wise is that currently this isn't possible with restricted mana (like mana that you can only use to cast creature spells) 
 
-1. [Bloodborn Scoundrels](https://scryfall.com/card/bbd/45/bloodborn-scoundrels)
-1. [Bring Down](https://scryfall.com/card/bbd/26/bring-down)
-1. [Charging Binox](https://scryfall.com/card/bbd/66/charging-binox)
-1. [Dwarven Lightsmith](https://scryfall.com/card/bbd/27/dwarven-lightsmith)
-1. [Fan Favorite](https://scryfall.com/card/bbd/46/fan-favorite)
-1. [Game Plan](https://scryfall.com/card/bbd/35/game-plan)
-1. [Gang Up](https://scryfall.com/card/bbd/47/gang-up)
-1. [Huddle Up](https://scryfall.com/card/bbd/36/huddle-up)
-1. [Lava-Field Overlord](https://scryfall.com/card/bbd/60/lava-field-overlord)
-1. [Magma Hellion](https://scryfall.com/card/bbd/61/magma-hellion)
-1. [Out of Bounds](https://scryfall.com/card/bbd/38/out-of-bounds)
-1. [Play of the Game](https://scryfall.com/card/bbd/29/play-of-the-game)
-1. [Skystreamer](https://scryfall.com/card/bbd/31/skystreamer)
-1. [Spellweaver Duo](https://scryfall.com/card/bbd/42/spellweaver-duo)
-1. [The Crowd Goes Wild](https://scryfall.com/card/bbd/68/the-crowd-goes-wild)
-1. [Vampire Charmseeker](https://scryfall.com/card/bbd/78/vampire-charmseeker)
+1. [Bloodborn Scoundrels](https://scryfall.com/card/bbd/45/bloodborn-scoundrels) - Assist
+1. [Bring Down](https://scryfall.com/card/bbd/26/bring-down) - Assist
+1. [Charging Binox](https://scryfall.com/card/bbd/66/charging-binox) - Assist
+1. [Dwarven Lightsmith](https://scryfall.com/card/bbd/27/dwarven-lightsmith) - Assist
+1. [Fan Favorite](https://scryfall.com/card/bbd/46/fan-favorite) - Assist
+1. [Game Plan](https://scryfall.com/card/bbd/35/game-plan) - Assist
+1. [Gang Up](https://scryfall.com/card/bbd/47/gang-up) - Assist
+1. [Huddle Up](https://scryfall.com/card/bbd/36/huddle-up) - Assist
+1. [Lava-Field Overlord](https://scryfall.com/card/bbd/60/lava-field-overlord) - Assist
+1. [Magma Hellion](https://scryfall.com/card/bbd/61/magma-hellion) - Assist
+1. [Out of Bounds](https://scryfall.com/card/bbd/38/out-of-bounds) - Assist
+1. [Play of the Game](https://scryfall.com/card/bbd/29/play-of-the-game) - Assist
+1. [Skystreamer](https://scryfall.com/card/bbd/31/skystreamer) - Assist
+1. [Spellweaver Duo](https://scryfall.com/card/bbd/42/spellweaver-duo) - Assist
+1. [The Crowd Goes Wild](https://scryfall.com/card/bbd/68/the-crowd-goes-wild) -Assist
+1. [Vampire Charmseeker](https://scryfall.com/card/bbd/78/vampire-charmseeker) - Assist
 
 ## Conspiracy: Take The Crown (CN2) (August 2016) [12 Cards]
 
