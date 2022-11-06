@@ -1,3 +1,15 @@
+## Cards in Forge
+
+| Format  | Total Cards  | Missing Cards | % Completed |
+| --------------- | --------------- | --------------- | --------------- |
+| Standard | Row 1 Column 2 | Row 1 Column 3 | Row 1 Column 3 |
+| Pioneer | Row 2 Column 2 | Row 2 Column 3 | Row 1 Column 3 |
+| Historic (including Alchemy cards) | Row 3 Column 2 | Row 3 Column 3 | Row 1 Column 3 |
+| Legacy| Row 3 Column 2 | Row 3 Column 3 | Row 1 Column 3 |
+| Vintage (including banned & restriced cards)| Row 3 Column 2 | Row 3 Column 3 | Row 1 Column 3 |
+
+## Missing tournament legal cards
+
 ### Transformers (BOT) [1 Card]
 1. [Prowl, Stoic Strategist](https://scryfall.com/card/bot/1/prowl-stoic-strategist-prowl-pursuit-vehicle) - Prowl currently can't be added due to how exile effects are handled in Forge.
 
@@ -118,16 +130,19 @@
 1. [Trash Bin](https://scryfall.com/card/unf/232a/trash-bin)
 1. [Tunnel of Love](https://scryfall.com/card/unf/234a/tunnel-of-love)
 
-## Dominaria United (DMU) & Alchemy Dominaria United (YDMU) [13 Cards]
+### Alchemy Dominaria United (YDMU) [2 Cards]
+
+1. [Goblin Morale Sergeant](https://scryfall.com/card/ydmu/14/goblin-morale-sergeant)
+1. [Benalish Knight-Counselor](https://scryfall.com/card/ydmu/1/benalish-knight-counselor)
+
+### Dominaria United (DMU) & [11 Cards]
 
 1. [Argivian Cavalier](https://scryfall.com/card/dmu/4/argivian-cavalier)
 1. [Balduvian Berserker](https://scryfall.com/card/dmu/116/balduvian-berserker)
 1. [Barkweave Crusher](https://scryfall.com/card/dmu/154/barkweave-crusher)
 1. [Benalish Faithbonder](https://scryfall.com/card/dmu/7/benalish-faithbonder)
-1. [Benalish Knight-Counselor](https://scryfall.com/card/ydmu/1/benalish-knight-counselor)
 1. [Coalition Skyknight](https://scryfall.com/card/dmu/14/coalition-skyknight)
 1. [Coalition Warbrute](https://scryfall.com/card/dmu/118/coalition-warbrute)
-1. [Goblin Morale Sergeant](https://scryfall.com/card/ydmu/14/goblin-morale-sergeant)
 1. [Guardian of New Benalia](https://scryfall.com/card/dmu/19/guardian-of-new-benalia)
 1. [Hexbane Tortoise](https://scryfall.com/card/dmu/166/hexbane-tortoise)
 1. [Keldon Flamesage](https://scryfall.com/card/dmu/135/keldon-flamesage)
