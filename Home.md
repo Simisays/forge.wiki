@@ -2,11 +2,10 @@
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | Row 1 Column 2 | Row 1 Column 3 | Row 1 Column 3 |
-| Pioneer | Row 2 Column 2 | Row 2 Column 3 | Row 1 Column 3 |
-| Historic (including Alchemy cards) | Row 3 Column 2 | Row 3 Column 3 | Row 1 Column 3 |
-| Legacy| Row 3 Column 2 | Row 3 Column 3 | Row 1 Column 3 |
-| Vintage (including banned & restriced cards)| Row 3 Column 2 | Row 3 Column 3 | Row 1 Column 3 |
+| Standard | Row 1 Column 2 | 11 | Row 1 Column 3 |
+| Modern | Row 2 Column 2 | 11  | Row 1 Column 3 |
+| Historic (including Alchemy cards) | Row 3 Column 2 | 13 | Row 1 Column 3 |
+| Vintage/Legacy/Commander (including banned & restriced cards)| Row 3 Column 2 | 164 | Row 1 Column 3 |
 
 ## Missing tournament legal cards
 
@@ -17,6 +16,8 @@
 1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh) - This card has a unique effect where each opponent must attack with at least one creature each turn, creating problems with how valid attack declarations are handled in Forge
 
 ### Unfinity (UNF) [110 Card]
+
+Unfinity introduced around 125 new cards that are eternal-legal. Most of these cards are behind new mechanics such as "Sticker" and "Attraction" or other weird mechanics. These mechanics are quiet hard to implement but should be possible long term.
 
 1. [Aerialephant](https://scryfall.com/card/unf/2/aerialephant)
 1. [_____ Bird Gets the Worm](https://scryfall.com/card/unf/5/_____-bird-gets-the-worm)
@@ -170,7 +171,7 @@ Forge is missing the cards with the "Assist" mechanic where other players may pa
 1. [The Crowd Goes Wild](https://scryfall.com/card/bbd/68/the-crowd-goes-wild) -Assist
 1. [Vampire Charmseeker](https://scryfall.com/card/bbd/78/vampire-charmseeker) - Assist
 
-## Conspiracy: Take The Crown (CN2) (August 2016) [12 Cards]
+### Conspiracy: Take The Crown (CN2) (August 2016) [12 Cards]
 
 Forge is missing a lot of the "Draft matters" or "Meta-Draft" cards. These cards allow you to do game actions during draft. Currently this would require a lot of work before this could be implemented. 
 
@@ -187,7 +188,7 @@ Forge is missing a lot of the "Draft matters" or "Meta-Draft" cards. These cards
 1. [Volatile Chimera](https://scryfall.com/card/cn2/59/volatile-chimera)
 1. [Regicide](https://scryfall.com/card/cn2/45/regicide)
 
-## Conspiracy (CNS) (June 2014) [13 cards]
+### Conspiracy (CNS) (June 2014) [13 cards]
 
 Same as above, implementing these "draft matters" cards would require a complete rework of how drafts work. Thankfully none of these cards are playable outside their limited environnement. 
 
