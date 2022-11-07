@@ -133,22 +133,21 @@ Unfinity introduced around 125 new cards that are eternal-legal. Most of these c
 
 ### Alchemy Dominaria United (YDMU) [2 Cards]
 
-1. [Goblin Morale Sergeant](https://scryfall.com/card/ydmu/14/goblin-morale-sergeant)
-1. [Benalish Knight-Counselor](https://scryfall.com/card/ydmu/1/benalish-knight-counselor)
+1. [Goblin Morale Sergeant](https://scryfall.com/card/ydmu/14/goblin-morale-sergeant) - Enlist
+1. [Benalish Knight-Counselor](https://scryfall.com/card/ydmu/1/benalish-knight-counselor) - Enlist
 
 ### Dominaria United (DMU) & [11 Cards]
-
-1. [Argivian Cavalier](https://scryfall.com/card/dmu/4/argivian-cavalier)
-1. [Balduvian Berserker](https://scryfall.com/card/dmu/116/balduvian-berserker)
-1. [Barkweave Crusher](https://scryfall.com/card/dmu/154/barkweave-crusher)
-1. [Benalish Faithbonder](https://scryfall.com/card/dmu/7/benalish-faithbonder)
-1. [Coalition Skyknight](https://scryfall.com/card/dmu/14/coalition-skyknight)
-1. [Coalition Warbrute](https://scryfall.com/card/dmu/118/coalition-warbrute)
-1. [Guardian of New Benalia](https://scryfall.com/card/dmu/19/guardian-of-new-benalia)
-1. [Hexbane Tortoise](https://scryfall.com/card/dmu/166/hexbane-tortoise)
-1. [Keldon Flamesage](https://scryfall.com/card/dmu/135/keldon-flamesage)
-1. [Linebreaker Baloth](https://scryfall.com/card/dmu/168/linebreaker-baloth)
-1. [Yavimaya Steelcrusher](https://scryfall.com/card/dmu/152/yavimaya-steelcrusher)
+1. [Argivian Cavalier](https://scryfall.com/card/dmu/4/argivian-cavalier) - Enlist
+1. [Balduvian Berserker](https://scryfall.com/card/dmu/116/balduvian-berserker) - Enlist
+1. [Barkweave Crusher](https://scryfall.com/card/dmu/154/barkweave-crusher) - Enlist
+1. [Benalish Faithbonder](https://scryfall.com/card/dmu/7/benalish-faithbonder) - Enlist
+1. [Coalition Skyknight](https://scryfall.com/card/dmu/14/coalition-skyknight) - Enlist
+1. [Coalition Warbrute](https://scryfall.com/card/dmu/118/coalition-warbrute) - Enlist
+1. [Guardian of New Benalia](https://scryfall.com/card/dmu/19/guardian-of-new-benalia) - Enlist
+1. [Hexbane Tortoise](https://scryfall.com/card/dmu/166/hexbane-tortoise) - Enlist
+1. [Keldon Flamesage](https://scryfall.com/card/dmu/135/keldon-flamesage) - Enlist
+1. [Linebreaker Baloth](https://scryfall.com/card/dmu/168/linebreaker-baloth) - Enlist
+1. [Yavimaya Steelcrusher](https://scryfall.com/card/dmu/152/yavimaya-steelcrusher) - Enlist
 
 ### Battlebond (BBD) (May 2018) [16 cards]
 
@@ -175,33 +174,33 @@ Forge is missing the cards with the "Assist" mechanic where other players may pa
 
 Forge is missing a lot of the "Draft matters" or "Meta-Draft" cards. These cards allow you to do game actions during draft. Currently this would require a lot of work before this could be implemented. 
 
-1. [Animus of Predation](https://scryfall.com/card/cn2/60/animus-of-predation)
-1. [Archdemon of Paliano](https://scryfall.com/card/cn2/39/archdemon-of-paliano)
-1. [Custodi Peacekeeper](https://scryfall.com/card/cn2/14/custodi-peacekeeper)
-1. [Garbage Fire](https://scryfall.com/card/cn2/52/garbage-fire)
-1. [Illusionary Informant](https://scryfall.com/card/cn2/32/illusionary-informant)
-1. [Paliano Vanguard](https://scryfall.com/card/cn2/20/paliano-vanguard)
-1. [Spire Phantasm](https://scryfall.com/card/cn2/37/spire-phantasm)
-1. [Pyretic Hunter](https://scryfall.com/card/cn2/56/pyretic-hunter)
-1. [Leovold's Operative](https://scryfall.com/card/cn2/66/leovolds-operative)
-1. [Noble Banneret](https://scryfall.com/card/cn2/17/noble-banneret)
-1. [Volatile Chimera](https://scryfall.com/card/cn2/59/volatile-chimera)
-1. [Regicide](https://scryfall.com/card/cn2/45/regicide)
+1. [Animus of Predation](https://scryfall.com/card/cn2/60/animus-of-predation) - Meta-Draft
+1. [Archdemon of Paliano](https://scryfall.com/card/cn2/39/archdemon-of-paliano) - Meta-Draft
+1. [Custodi Peacekeeper](https://scryfall.com/card/cn2/14/custodi-peacekeeper) - Meta-Draft
+1. [Garbage Fire](https://scryfall.com/card/cn2/52/garbage-fire) - Meta-Draft
+1. [Illusionary Informant](https://scryfall.com/card/cn2/32/illusionary-informant) - Meta-Draft
+1. [Paliano Vanguard](https://scryfall.com/card/cn2/20/paliano-vanguard) - Meta-Draft
+1. [Spire Phantasm](https://scryfall.com/card/cn2/37/spire-phantasm) - Meta-Draft
+1. [Pyretic Hunter](https://scryfall.com/card/cn2/56/pyretic-hunter) - Meta-Draft
+1. [Leovold's Operative](https://scryfall.com/card/cn2/66/leovolds-operative) - Meta-Draft
+1. [Noble Banneret](https://scryfall.com/card/cn2/17/noble-banneret) - Meta-Draft
+1. [Volatile Chimera](https://scryfall.com/card/cn2/59/volatile-chimera) - Meta-Draft
+1. [Regicide](https://scryfall.com/card/cn2/45/regicide) - Meta-Draft
 
 ### Conspiracy (CNS) (June 2014) [13 cards]
 
 Same as above, implementing these "draft matters" cards would require a complete rework of how drafts work. Thankfully none of these cards are playable outside their limited environnement. 
 
-1. [Aether Searcher](https://scryfall.com/card/cns/53/aether-searcher)
-1. [Agent of Acquisitions](https://scryfall.com/card/cns/54/agent-of-acquisitions)
-1. [Backup Plan](https://scryfall.com/card/cns/2/backup-plan)
-1. [Canal Dredger](https://scryfall.com/card/cns/55/canal-dredger)
-1. [Cogwork Grinder](https://scryfall.com/card/cns/57/cogwork-grinder)
-1. [Cogwork Librarian](https://scryfall.com/card/cns/58/cogwork-librarian)
-1. [Cogwork Spy](https://scryfall.com/card/cns/59/cogwork-spy)
-1. [Cogwork Tracker](https://scryfall.com/card/cns/60/cogwork-tracker)
-1. [Deal Broker](https://scryfall.com/card/cns/61/deal-broker)
-1. [Lore Seeker](https://scryfall.com/card/cns/62/lore-seeker)
-1. [Lurking Automaton](https://scryfall.com/card/cns/63/lurking-automaton)
-1. [Paliano, the High City](https://scryfall.com/card/cns/65/paliano-the-high-city)
-1. [Whispergear Sneak](https://scryfall.com/card/cns/64/whispergear-sneak)
+1. [Aether Searcher](https://scryfall.com/card/cns/53/aether-searcher) - Meta-Draft
+1. [Agent of Acquisitions](https://scryfall.com/card/cns/54/agent-of-acquisitions) - Meta-Draft
+1. [Backup Plan](https://scryfall.com/card/cns/2/backup-plan) - Meta-Draft
+1. [Canal Dredger](https://scryfall.com/card/cns/55/canal-dredger) - Meta-Draft
+1. [Cogwork Grinder](https://scryfall.com/card/cns/57/cogwork-grinder) - Meta-Draft
+1. [Cogwork Librarian](https://scryfall.com/card/cns/58/cogwork-librarian) - Meta-Draft
+1. [Cogwork Spy](https://scryfall.com/card/cns/59/cogwork-spy) - Meta-Draft
+1. [Cogwork Tracker](https://scryfall.com/card/cns/60/cogwork-tracker) - Meta-Draft
+1. [Deal Broker](https://scryfall.com/card/cns/61/deal-broker) - Meta-Draft
+1. [Lore Seeker](https://scryfall.com/card/cns/62/lore-seeker) - Meta-Draft
+1. [Lurking Automaton](https://scryfall.com/card/cns/63/lurking-automaton) - Meta-Draft
+1. [Paliano, the High City](https://scryfall.com/card/cns/65/paliano-the-high-city) - Meta-Draft
+1. [Whispergear Sneak](https://scryfall.com/card/cns/64/whispergear-sneak) - Meta-Draft
