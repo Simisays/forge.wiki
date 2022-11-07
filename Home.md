@@ -112,24 +112,24 @@ Unfinity introduced around 125 new cards that are eternal-legal. Most of these c
 1. [Bounce Chamber](https://scryfall.com/card/unf/201a/bounce-chamber)
 1. [Bumper Cars](https://scryfall.com/card/unf/202a/bumper-cars)
 1. [Clown Extruder](https://scryfall.com/card/unf/204a/clown-extruder)
-1. [Concession Stand](https://scryfall.com/card/unf/205a/concession-stand)
-1. [Costume Shop](https://scryfall.com/card/unf/206a/costume-shop)
-1. [Drop Tower](https://scryfall.com/card/unf/209a/drop-tower)
-1. [Ferris Wheel](https://scryfall.com/card/unf/210/ferris-wheel)
-1. [Foam Weapons Kiosk](https://scryfall.com/card/unf/211a/foam-weapons-kiosk)
-1. [Fortune Teller](https://scryfall.com/card/unf/212a/fortune-teller)
-1. [Hall of Mirrors](https://scryfall.com/card/unf/216a/hall-of-mirrors)
-1. [Haunted House](https://scryfall.com/card/unf/217a/haunted-house)
-1. [Information Booth](https://scryfall.com/card/unf/218a/information-booth)
-1. [Kiddie Coaster](https://scryfall.com/card/unf/219a/kiddie-coaster)
-1. [Merry-Go-Round](https://scryfall.com/card/unf/222a/merry-go-round)
-1. [Pick-a-Beeble](https://scryfall.com/card/unf/223a/pick-a-beeble)
-1. [Roller Coaster](https://scryfall.com/card/unf/225a/roller-coaster)
-1. [Spinny Ride](https://scryfall.com/card/unf/227a/spinny-ride)
-1. [Storybook Ride](https://scryfall.com/card/unf/229a/storybook-ride)
-1. [Swinging Ship](https://scryfall.com/card/unf/231a/swinging-ship)
-1. [Trash Bin](https://scryfall.com/card/unf/232a/trash-bin)
-1. [Tunnel of Love](https://scryfall.com/card/unf/234a/tunnel-of-love)
+1. [Concession Stand](https://scryfall.com/card/unf/205a/concession-stand) - Attraction
+1. [Costume Shop](https://scryfall.com/card/unf/206a/costume-shop) - Attraction
+1. [Drop Tower](https://scryfall.com/card/unf/209a/drop-tower) - Attraction
+1. [Ferris Wheel](https://scryfall.com/card/unf/210/ferris-wheel) - Attraction
+1. [Foam Weapons Kiosk](https://scryfall.com/card/unf/211a/foam-weapons-kiosk) - Attraction
+1. [Fortune Teller](https://scryfall.com/card/unf/212a/fortune-teller) - Attraction
+1. [Hall of Mirrors](https://scryfall.com/card/unf/216a/hall-of-mirrors) - Attraction
+1. [Haunted House](https://scryfall.com/card/unf/217a/haunted-house) - Attraction
+1. [Information Booth](https://scryfall.com/card/unf/218a/information-booth) - Attraction
+1. [Kiddie Coaster](https://scryfall.com/card/unf/219a/kiddie-coaster) - Attraction
+1. [Merry-Go-Round](https://scryfall.com/card/unf/222a/merry-go-round) - Attraction
+1. [Pick-a-Beeble](https://scryfall.com/card/unf/223a/pick-a-beeble) - Attraction
+1. [Roller Coaster](https://scryfall.com/card/unf/225a/roller-coaster) - Attraction
+1. [Spinny Ride](https://scryfall.com/card/unf/227a/spinny-ride) - Attraction
+1. [Storybook Ride](https://scryfall.com/card/unf/229a/storybook-ride) - Attraction
+1. [Swinging Ship](https://scryfall.com/card/unf/231a/swinging-ship) - Attraction
+1. [Trash Bin](https://scryfall.com/card/unf/232a/trash-bin) - Attraction
+1. [Tunnel of Love](https://scryfall.com/card/unf/234a/tunnel-of-love) - Attraction
 
 ### Alchemy Dominaria United (YDMU) [2 Cards]
 
