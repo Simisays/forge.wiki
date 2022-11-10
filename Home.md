@@ -279,3 +279,16 @@ Same as above, implementing these "draft matters" cards would require a complete
 1. [Barry's Land](https://scryfall.com/card/cmb2/113/barrys-land)
 1. [Gold Mine](https://scryfall.com/card/cmb2/116/gold-mine)
 1. [Rift](https://scryfall.com/card/cmb2/119/rift)
+
+## Heroes of the Realms
+
+Cards that are given as gifts to employees of Wizards of the Coast.
+
+1. [Optimus Prime, Inspiring Leader](https://scryfall.com/card/htr18/2/optimus-prime-inspiring-leader)
+1. [Sol, Advocate Eternal](https://scryfall.com/card/htr18/3/sol-advocate-eternal)
+1. [Collectigull // Only the Best](https://scryfall.com/card/htr19/1/collectigull-only-the-best)
+1. [Keeper of the Secret Lair](https://scryfall.com/card/htr19/2/keeper-of-the-secret-lair)
+1. [Champions of Archery // Join the Group](https://scryfall.com/card/htr19/4/champions-of-archery-join-the-group)
+1. [Myntasha, Honored One](https://scryfall.com/card/htr19/5/myntasha-honored-one)
+1. [Fabled Path of Searo Point](https://scryfall.com/card/htr19/7/fabled-path-of-searo-point)
+1. [The Secret Lair](https://scryfall.com/card/htr20/3/the-secret-lair)
