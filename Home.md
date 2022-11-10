@@ -239,7 +239,6 @@ Same as above, implementing these "draft matters" cards would require a complete
 1. [Spellmorph Raise Dead](https://scryfall.com/card/cmb2/46/spellmorph-raise-dead)
 1. [Sunimret](https://scryfall.com/card/cmb2/47/sunimret)
 1. [Swarm of Locus](https://scryfall.com/card/cmb2/48/swarm-of-locus)
-1. [Underdark Beholder](https://scryfall.com/card/cmb2/49/underdark-beholder)
 1. [Witty Demon](https://scryfall.com/card/cmb2/50/witty-demon)
 1. [Bombardment](https://scryfall.com/card/cmb2/53/bombardment)
 1. [High Troller](https://scryfall.com/card/cmb2/54/high-troller)
