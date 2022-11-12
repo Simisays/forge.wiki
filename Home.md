@@ -22,17 +22,19 @@ Total number of cards in Forge (as of the release of Brother's War):
 
 Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code. 
 
+1. [Circuits Act](https://scryfall.com/card/unf/103/circuits-act) -None 
+1. [Eelectrocute](https://scryfall.com/card/unf/106/eelectrocute) - None
 1. [Aerialephant](https://scryfall.com/card/unf/2/aerialephant) - Sticker
-1. [_____ Bird Gets the Worm](https://scryfall.com/card/unf/5/_____-bird-gets-the-worm) - Sticker
-1. [Complaints Clerk](https://scryfall.com/card/unf/7/complaints-clerk) - Attraction
-1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie) - Attraction
-1. [Park Bleater](https://scryfall.com/card/unf/21/park-bleater) - Sticker
-1. [Pin Collection](https://scryfall.com/card/unf/23/pin-collection) - Sticker
-1. [Ride Guide](https://scryfall.com/card/unf/24/ride-guide) - Attraction
 1. [Robo-Piñata](https://scryfall.com/card/unf/25/robo-pi%C3%B1ata) - Sticker
 1. [Sanguine Sipper](https://scryfall.com/card/unf/26/sanguine-sipper) - Sticker
+1. [_____ Bird Gets the Worm](https://scryfall.com/card/unf/5/_____-bird-gets-the-worm) - Sticker
+1. [Park Bleater](https://scryfall.com/card/unf/21/park-bleater) - Sticker
+1. [Pin Collection](https://scryfall.com/card/unf/23/pin-collection) - Sticker
+1. [Sword-Swallowing Seraph](https://scryfall.com/card/unf/30/sword-swallowing-seraph) - Sticker
+1. [Complaints Clerk](https://scryfall.com/card/unf/7/complaints-clerk) - Attraction
+1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie) - Attraction
+1. [Ride Guide](https://scryfall.com/card/unf/24/ride-guide) - Attraction
 1. [Starlight Spectacular](https://scryfall.com/card/unf/28/starlight-spectacular) - "Each of those creatures gets +1/+1 until end of turn for each creature chosen before it. "
-1. [Sword-Swallowing Seraph](https://scryfall.com/card/unf/30/sword-swallowing-seraph)
 1. [Baaallerina](https://scryfall.com/card/unf/35/baaallerina)
 1. [Bamboozling Beeble](https://scryfall.com/card/unf/37/bamboozling-beeble)
 1. [Bioluminary](https://scryfall.com/card/unf/38/bioluminary)
@@ -68,8 +70,7 @@ Unfinity introduced around 125 new cards that are eternal-legal. Before we can i
 1. [Xenosquirrels](https://scryfall.com/card/unf/96/xenosquirrels)
 1. [_____ Balls of Fire](https://scryfall.com/card/unf/100/_____-balls-of-fire) - Sticker
 1. [Big Winner](https://scryfall.com/card/unf/101/big-winner)
-1. [Circuits Act](https://scryfall.com/card/unf/103/circuits-act)
-1. [Eelectrocute](https://scryfall.com/card/unf/106/eelectrocute)
+
 1. [_____ Goblin](https://scryfall.com/card/unf/107/_____-goblin) - Sticker
 1. [Goblin Airbrusher](https://scryfall.com/card/unf/108/goblin-airbrusher)
 1. [Minotaur de Force](https://scryfall.com/card/unf/114/minotaur-de-force)
