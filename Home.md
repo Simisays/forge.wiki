@@ -18,16 +18,10 @@ Total number of cards in Forge (as of the release of Brother's War):
 
 1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh) - This card has a unique effect where each opponent must attack with at least one creature each turn, creating problems with how valid attack declarations are handled in Forge
 
-### Unfinity (UNF) [110 Card]
+### Unfinity (UNF) [118 Card]
 
 Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code. 
 
-1. [Circuits Act](https://scryfall.com/card/unf/103/circuits-act) -None 
-1. [Eelectrocute](https://scryfall.com/card/unf/106/eelectrocute) - None
-1. [Celebr-8000](https://scryfall.com/card/unf/185/celebr-8000) - Other
-1. [Space Beleren](https://scryfall.com/card/unf/178/space-beleren) - Other
-1. [Starlight Spectacular](https://scryfall.com/card/unf/28/starlight-spectacular) - "Each of those creatures gets +1/+1 until end of turn for each creature chosen before it. "
-1. [Magar of the Magic Strings](https://scryfall.com/card/unf/171/magar-of-the-magic-strings) - Other
 1. [Comet, Stellar Pup](https://scryfall.com/card/unf/166/comet-stellar-pup) - Dice roll Changes
 1. [Bamboozling Beeble](https://scryfall.com/card/unf/37/bamboozling-beeble) - Dice roll Changes
 1. [Clown Car](https://scryfall.com/card/unf/186/clown-car) - Dice Roll Changes
@@ -38,8 +32,12 @@ Unfinity introduced around 125 new cards that are eternal-legal. Before we can i
 1. [Vedalken Squirrel-Whacker](https://scryfall.com/card/unf/63/vedalken-squirrel-whacker) - Dice Roll Changes
 1. [Night Shift of the Living Dead](https://scryfall.com/card/unf/81/night-shift-of-the-living-dead) Dice Roll Changes
 1. [Attempted Murder](https://scryfall.com/card/unf/66/attempted-murder) - Dice Roll Changes
+1. [Circuits Act](https://scryfall.com/card/unf/103/circuits-act) -Dice Roll Changes 
+1. [Space Beleren](https://scryfall.com/card/unf/178/space-beleren) - Space sculptor 
+1. [Starlight Spectacular](https://scryfall.com/card/unf/28/starlight-spectacular) - "Each of those creatures gets +1/+1 until end of turn for each creature chosen before it. "
+1. [Magar of the Magic Strings](https://scryfall.com/card/unf/171/magar-of-the-magic-strings) - Noted Name
 1. [Exchange of Words](https://scryfall.com/card/unf/45/exchange-of-words) - Exchange text box
-1. [Embiggen](https://scryfall.com/card/unf/137/embiggen) - Other
+1. [Embiggen](https://scryfall.com/card/unf/137/embiggen) - for each supertype, card type, and subtype it has
 1. [Baaallerina](https://scryfall.com/card/unf/35/baaallerina) - Sticker
 1. [Bioluminary](https://scryfall.com/card/unf/38/bioluminary) - Sticker
 1. [Croakid Amphibonaut](https://scryfall.com/card/unf/43/croakid-amphibonaut) - Sticker
