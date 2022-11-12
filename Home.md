@@ -15,22 +15,23 @@ Total number of cards in Forge (as of the release of Brother's War):
 1. [Prowl, Stoic Strategist](https://scryfall.com/card/bot/1/prowl-stoic-strategist-prowl-pursuit-vehicle) - Prowl currently can't be added due to how exile effects are handled in Forge.
 
 ### Warhammer 40,000 Commander Deck Set (40K) [1 Card]
+
 1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh) - This card has a unique effect where each opponent must attack with at least one creature each turn, creating problems with how valid attack declarations are handled in Forge
 
 ### Unfinity (UNF) [110 Card]
 
-Unfinity introduced around 125 new cards that are eternal-legal. Most of these cards are behind new mechanics such as "Sticker" and "Attraction" or other weird mechanics. These mechanics are quiet hard to implement but should be possible long term.
+Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code. 
 
-1. [Aerialephant](https://scryfall.com/card/unf/2/aerialephant)
-1. [_____ Bird Gets the Worm](https://scryfall.com/card/unf/5/_____-bird-gets-the-worm)
-1. [Complaints Clerk](https://scryfall.com/card/unf/7/complaints-clerk)
-1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie)
-1. [Park Bleater](https://scryfall.com/card/unf/21/park-bleater)
-1. [Pin Collection](https://scryfall.com/card/unf/23/pin-collection)
-1. [Ride Guide](https://scryfall.com/card/unf/24/ride-guide)
-1. [Robo-Piñata](https://scryfall.com/card/unf/25/robo-pi%C3%B1ata)
-1. [Sanguine Sipper](https://scryfall.com/card/unf/26/sanguine-sipper)
-1. [Starlight Spectacular](https://scryfall.com/card/unf/28/starlight-spectacular)
+1. [Aerialephant](https://scryfall.com/card/unf/2/aerialephant) - Sticker
+1. [_____ Bird Gets the Worm](https://scryfall.com/card/unf/5/_____-bird-gets-the-worm) - Sticker
+1. [Complaints Clerk](https://scryfall.com/card/unf/7/complaints-clerk) - Attraction
+1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie) - Attraction
+1. [Park Bleater](https://scryfall.com/card/unf/21/park-bleater) - Sticker
+1. [Pin Collection](https://scryfall.com/card/unf/23/pin-collection) - Sticker
+1. [Ride Guide](https://scryfall.com/card/unf/24/ride-guide) - Attraction
+1. [Robo-Piñata](https://scryfall.com/card/unf/25/robo-pi%C3%B1ata) - Sticker
+1. [Sanguine Sipper](https://scryfall.com/card/unf/26/sanguine-sipper) - Sticker
+1. [Starlight Spectacular](https://scryfall.com/card/unf/28/starlight-spectacular) - "Each of those creatures gets +1/+1 until end of turn for each creature chosen before it. "
 1. [Sword-Swallowing Seraph](https://scryfall.com/card/unf/30/sword-swallowing-seraph)
 1. [Baaallerina](https://scryfall.com/card/unf/35/baaallerina)
 1. [Bamboozling Beeble](https://scryfall.com/card/unf/37/bamboozling-beeble)
