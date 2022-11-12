@@ -63,13 +63,13 @@ Unfinity introduced around 125 new cards that are eternal-legal. Most of these c
 1. [Scared Stiff](https://scryfall.com/card/unf/90/scared-stiff)
 1. [Soul Swindler](https://scryfall.com/card/unf/93/soul-swindler)
 1. [Step Right Up](https://scryfall.com/card/unf/94/step-right-up)
-1. [Wolf in _____ Clothing](https://scryfall.com/card/unf/95/wolf-in-_____-clothing)
+1. [Wolf in _____ Clothing](https://scryfall.com/card/unf/95/wolf-in-_____-clothing) - Sticker
 1. [Xenosquirrels](https://scryfall.com/card/unf/96/xenosquirrels)
-1. [_____ Balls of Fire](https://scryfall.com/card/unf/100/_____-balls-of-fire)
+1. [_____ Balls of Fire](https://scryfall.com/card/unf/100/_____-balls-of-fire) - Sticker
 1. [Big Winner](https://scryfall.com/card/unf/101/big-winner)
 1. [Circuits Act](https://scryfall.com/card/unf/103/circuits-act)
 1. [Eelectrocute](https://scryfall.com/card/unf/106/eelectrocute)
-1. [_____ Goblin](https://scryfall.com/card/unf/107/_____-goblin)
+1. [_____ Goblin](https://scryfall.com/card/unf/107/_____-goblin) - Sticker
 1. [Goblin Airbrusher](https://scryfall.com/card/unf/108/goblin-airbrusher)
 1. [Minotaur de Force](https://scryfall.com/card/unf/114/minotaur-de-force)
 1. [Proficient Pyrodancer](https://scryfall.com/card/unf/120/proficient-pyrodancer)
@@ -83,17 +83,17 @@ Unfinity introduced around 125 new cards that are eternal-legal. Most of these c
 1. [Coming Attraction](https://scryfall.com/card/unf/135/coming-attraction)
 1. [Done for the Day](https://scryfall.com/card/unf/136/done-for-the-day)
 1. [Embiggen](https://scryfall.com/card/unf/137/embiggen)
-1. [Fight the _____ Fight](https://scryfall.com/card/unf/138/fight-the-_____-fight)
+1. [Fight the _____ Fight](https://scryfall.com/card/unf/138/fight-the-_____-fight) - Sticker
 1. [Finishing Move](https://scryfall.com/card/unf/139/finishing-move)
 1. [Grabby Tabby](https://scryfall.com/card/unf/140/grabby-tabby)
 1. [Lineprancers](https://scryfall.com/card/unf/146/lineprancers)
-1. [_____-o-saurus](https://scryfall.com/card/unf/148/_____-o-saurus)
+1. [_____-o-saurus](https://scryfall.com/card/unf/148/_____-o-saurus) - Sticker
 1. [Petting Zookeeper](https://scryfall.com/card/unf/150/petting-zookeeper)
 1. [Squirrel Squatters](https://scryfall.com/card/unf/156/squirrel-squatters)
 1. [Stiltstrider](https://scryfall.com/card/unf/157/stiltstrider)
-1. [Ambassador Blorpityblorpboop](https://scryfall.com/card/unf/161/ambassador-blorpityblorpboop)
+1. [Ambassador Blorpityblorpboop](https://scryfall.com/card/unf/161/ambassador-blorpityblorpboop) - Sticker
 1. [Captain Rex Nebula](https://scryfall.com/card/unf/164/captain-rex-nebula)
-1. [Comet, Stellar Pup](https://scryfall.com/card/unf/166/comet-stellar-pup)
+1. [Comet, Stellar Pup](https://scryfall.com/card/unf/166/comet-stellar-pup) - Diceroll Changes
 1. [Dee Kay, Finder of the Lost](https://scryfall.com/card/unf/167/dee-kay-finder-of-the-lost)
 1. [Magar of the Magic Strings](https://scryfall.com/card/unf/171/magar-of-the-magic-strings)
 1. [Monoxa, Midway Manager](https://scryfall.com/card/unf/173/monoxa-midway-manager)
@@ -106,14 +106,14 @@ Unfinity introduced around 125 new cards that are eternal-legal. Most of these c
 1. [Celebr-8000](https://scryfall.com/card/unf/185/celebr-8000)
 1. [Clown Car](https://scryfall.com/card/unf/186/clown-car)
 1. [Draconian Gate-Bot](https://scryfall.com/card/unf/188/draconian-gate-bot)
-1. [_____ _____ Rocketship](https://scryfall.com/card/unf/191/_____-_____-rocketship)
+1. [_____ _____ Rocketship](https://scryfall.com/card/unf/191/_____-_____-rocketship) - Sticker
 1. [Ticket Turbotubes](https://scryfall.com/card/unf/194/ticket-turbotubes)
 1. [Ticketomaton](https://scryfall.com/card/unf/195/ticketomaton)
 1. [Wicker Picker](https://scryfall.com/card/unf/196/wicker-picker)
 1. [Balloon Stand](https://scryfall.com/card/unf/200a/balloon-stand)
 1. [Bounce Chamber](https://scryfall.com/card/unf/201a/bounce-chamber)
 1. [Bumper Cars](https://scryfall.com/card/unf/202a/bumper-cars)
-1. [Clown Extruder](https://scryfall.com/card/unf/204a/clown-extruder)
+1. [Clown Extruder](https://scryfall.com/card/unf/204a/clown-extruder) - Attraction
 1. [Concession Stand](https://scryfall.com/card/unf/205a/concession-stand) - Attraction
 1. [Costume Shop](https://scryfall.com/card/unf/206a/costume-shop) - Attraction
 1. [Drop Tower](https://scryfall.com/card/unf/209a/drop-tower) - Attraction
@@ -139,6 +139,7 @@ Unfinity introduced around 125 new cards that are eternal-legal. Most of these c
 1. [Benalish Knight-Counselor](https://scryfall.com/card/ydmu/1/benalish-knight-counselor) - Enlist
 
 ### Dominaria United (DMU) & [11 Cards]
+
 1. [Argivian Cavalier](https://scryfall.com/card/dmu/4/argivian-cavalier) - Enlist
 1. [Balduvian Berserker](https://scryfall.com/card/dmu/116/balduvian-berserker) - Enlist
 1. [Barkweave Crusher](https://scryfall.com/card/dmu/154/barkweave-crusher) - Enlist
@@ -153,7 +154,7 @@ Unfinity introduced around 125 new cards that are eternal-legal. Most of these c
 
 ### Battlebond (BBD) (May 2018) [16 cards]
 
-Forge is missing the cards with the "Assist" mechanic where other players may pay mana to help cast the spell. The main problem engine wise is that currently this isn't possible with restricted mana (like mana that you can only use to cast creature spells) 
+Forge is missing all the cards with the "Assist" mechanic. This mechanic allows other players to help casting the spell by paying part of the mana cost. Engine wise, the main problem is that there are problems with how this mechanic interacts with restricted mana (like mana that you can only use to cast creature spells). 
 
 1. [Bloodborn Scoundrels](https://scryfall.com/card/bbd/45/bloodborn-scoundrels) - Assist
 1. [Bring Down](https://scryfall.com/card/bbd/26/bring-down) - Assist
@@ -174,7 +175,7 @@ Forge is missing the cards with the "Assist" mechanic where other players may pa
 
 ### Conspiracy: Take The Crown (CN2) (August 2016) [12 Cards]
 
-Forge is missing a lot of the "Draft matters" or "Meta-Draft" cards. These cards allow you to do game actions during draft. Currently this would require a lot of work before this could be implemented. 
+Forge is missing the "Draft matters" or "Meta-Draft" cards from both Conspiracy sets. These cards allow you to reveal the card during draft and change the ways the drafting process work . It would require a substantial rework of how drafts work in Forge to implement these cards. Thankfully these cards are pretty much unplayable outside their limited environement. 
 
 1. [Animus of Predation](https://scryfall.com/card/cn2/60/animus-of-predation) - Meta-Draft
 1. [Archdemon of Paliano](https://scryfall.com/card/cn2/39/archdemon-of-paliano) - Meta-Draft
@@ -190,8 +191,6 @@ Forge is missing a lot of the "Draft matters" or "Meta-Draft" cards. These cards
 1. [Regicide](https://scryfall.com/card/cn2/45/regicide) - Meta-Draft
 
 ### Conspiracy (CNS) (June 2014) [13 cards]
-
-Same as above, implementing these "draft matters" cards would require a complete rework of how drafts work. Thankfully none of these cards are playable outside their limited environnement. 
 
 1. [Aether Searcher](https://scryfall.com/card/cns/53/aether-searcher) - Meta-Draft
 1. [Agent of Acquisitions](https://scryfall.com/card/cns/54/agent-of-acquisitions) - Meta-Draft
