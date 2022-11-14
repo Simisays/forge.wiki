@@ -1,17 +1,18 @@
-## Missing Cards in Forge - As of the Release of Brother's War
+## Missing Cards in Forge
 
-Total number of cards in Forge (as of the release of Brother's War): 
+Total number of unique cards in Forge (as of the release of Brother's War): 24 641
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | Row 1 Column 2 | 11 | Row 1 Column 3 |
-| Modern | Row 2 Column 2 | 11  | Row 1 Column 3 |
-| Historic (including Alchemy cards) | Row 3 Column 2 | 13 | Row 1 Column 3 |
-| Vintage/Legacy/Commander (including banned & restriced cards)| Row 3 Column 2 | 164 | Row 1 Column 3 |
+| Standard | 1,617 | 11 | 99.3 % |
+| Modern | 16,740 | 11  | 99.9 % |
+| Historic (including Alchemy cards) | 7,471 | 13 | 99.8 % |
+| Vintage/Legacy/Commander (including banned & restriced cards)| 24.191 | 164 | 99.3 |
 
 ## Missing tournament legal cards
 
 ### Transformers (BOT) [1 Card]
+
 1. [Prowl, Stoic Strategist](https://scryfall.com/card/bot/1/prowl-stoic-strategist-prowl-pursuit-vehicle) - Prowl currently can't be added due to how exile effects are handled in Forge.
 
 ### Warhammer 40,000 Commander Deck Set (40K) [1 Card]
