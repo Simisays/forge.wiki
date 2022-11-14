@@ -7,7 +7,7 @@ Total number of unique cards in Forge (as of the release of Brother's War): 24 6
 | Standard | 1,617 | 11 | 99.3 % |
 | Modern | 16,740 | 11  | 99.9 % |
 | Historic (including Alchemy cards) | 7,471 | 13 | 99.8 % |
-| Vintage/Legacy/Commander (including banned & restriced cards)| 24.191 | 164 | 99.3 |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24.191 | 164 | 99.3 % |
 
 ## Missing tournament legal cards
 
@@ -153,7 +153,7 @@ Unfinity introduced around 125 new cards that are eternal-legal. Before we can i
 
 ### Battlebond (BBD) (May 2018) [16 cards]
 
-Forge is missing all the cards with the "Assist" mechanic. This mechanic allows other players to help casting the spell by paying part of the mana cost. Engine wise, the main problem is that there are problems with how this mechanic interacts with restricted mana (like mana that you can only use to cast creature spells). 
+Forge is missing all the cards with the "Assist" mechanic. This mechanic allows other players to help cast the spell by paying part of the mana cost. Engine wise, the main problem is that there are problems with how this mechanic interacts with restricted mana (like for instance mana that you can only use to cast creature spells). 
 
 1. [Bloodborn Scoundrels](https://scryfall.com/card/bbd/45/bloodborn-scoundrels) - Assist
 1. [Bring Down](https://scryfall.com/card/bbd/26/bring-down) - Assist
@@ -174,7 +174,7 @@ Forge is missing all the cards with the "Assist" mechanic. This mechanic allows 
 
 ### Conspiracy: Take The Crown (CN2) (August 2016) [12 Cards]
 
-Forge is missing the "Draft matters" or "Meta-Draft" cards from both Conspiracy sets. These cards allow you to reveal the card during draft and change the ways the drafting process work . It would require a substantial rework of how drafts work in Forge to implement these cards. Thankfully these cards are pretty much unplayable outside their limited environement. 
+Forge is missing the "Draft matters" or "Meta-Draft" cards from both Conspiracy sets. These cards allow you to reveal the card during draft and change the ways the drafting process work. To implement these cards, it would require a substantial rework of how drafts work in Forge. Thankfully these cards are pretty much unplayable outside their limited environment. 
 
 1. [Animus of Predation](https://scryfall.com/card/cn2/60/animus-of-predation) - Meta-Draft
 1. [Archdemon of Paliano](https://scryfall.com/card/cn2/39/archdemon-of-paliano) - Meta-Draft
