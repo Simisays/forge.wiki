@@ -19,7 +19,7 @@ Total number of unique cards in Forge (as of the release of Brother's War): 24 6
 
 1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh) - This card has a unique effect where each opponent must attack with at least one creature each turn, creating problems with how valid attack declarations are handled in Forge
 
-### Unfinity (UNF) [118 Card]
+### Unfinity (UNF) [118 Cards]
 
 Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code. 
 
