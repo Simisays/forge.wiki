@@ -7,7 +7,7 @@ Total number of unique cards in Forge (as of the release of Brother's War): 24 6
 | Standard | 1,617 | 11 | 99.3 % |
 | Modern | 16,740 | 11  | 99.9 % |
 | Historic (including Alchemy cards) | 7,471 | 13 | 99.8 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24.191 | 164 | 99.3 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24.191 | 152 | 99.3 % |
 
 ## Missing tournament legal cards
 
