@@ -23,18 +23,9 @@ Total number of unique cards in Forge (as of the release of Brother's War): 24 6
 
 Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code. 
 
-1. [Comet, Stellar Pup](https://scryfall.com/card/unf/166/comet-stellar-pup) - Dice roll Changes
-1. [Bamboozling Beeble](https://scryfall.com/card/unf/37/bamboozling-beeble) - Dice roll Changes
-1. [Clown Car](https://scryfall.com/card/unf/186/clown-car) - Dice Roll Changes
-1. [Atomwheel Acrobats](https://scryfall.com/card/unf/130/atomwheel-acrobats) - Dice Roll Changes
-1. [Centaur of Attention](https://scryfall.com/card/unf/132/centaur-of-attention) - Dice Roll Changes
-1. [Monoxa, Midway Manager](https://scryfall.com/card/unf/173/monoxa-midway-manager) - Dice Roll Changes
 1. [Xenosquirrels](https://scryfall.com/card/unf/96/xenosquirrels) - Dice Roll Changes
 1. [Vedalken Squirrel-Whacker](https://scryfall.com/card/unf/63/vedalken-squirrel-whacker) - Dice Roll Changes
 1. [Night Shift of the Living Dead](https://scryfall.com/card/unf/81/night-shift-of-the-living-dead) Dice Roll Changes
-1. [Attempted Murder](https://scryfall.com/card/unf/66/attempted-murder) - Dice Roll Changes
-1. [Circuits Act](https://scryfall.com/card/unf/103/circuits-act) -Dice Roll Changes 
-1. [Space Beleren](https://scryfall.com/card/unf/178/space-beleren) - Space sculptor 
 1. [Starlight Spectacular](https://scryfall.com/card/unf/28/starlight-spectacular) - "Each of those creatures gets +1/+1 until end of turn for each creature chosen before it. "
 1. [Magar of the Magic Strings](https://scryfall.com/card/unf/171/magar-of-the-magic-strings) - Noted Name
 1. [Exchange of Words](https://scryfall.com/card/unf/45/exchange-of-words) - Exchange text box
