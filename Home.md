@@ -38,16 +38,3 @@ Placeholder
 1. [Topdeck the Halls](https://scryfall.com/card/hho/20/topdeck-the-halls) - Decorated cards
 1. [Last-Minute Chopping](https://scryfall.com/card/hho/21/last-minute-chopping)  Physical Action
 1. [Chaos Wrap](https://scryfall.com/card/hho/22/chaos-wrap) - "Wrap a card"
-
-
-
-
-Features 
-
-* Over 25 000 unique cards implemented, including all of the modern legal ones. 
-* Possibility 
-* Booster draft for all released sets, Jumpstart, Sealed deck, Cube
-* Over 500 different Magic puzzles to solve
-* A quest mode with over twenty differnt planes and over 1000 different AI opponent to fight.
-* A Shandalar
-* Basic Multiplayer funcionability. 
